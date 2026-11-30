@@ -1,0 +1,30 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "extended-srgb:0.13725,0.24314,0.46275,1.00000",
+      "extended-srgb:0.00392,0.59608,0.68627,1.00000"
+    ]
+  },
+  "groups": [
+    {
+      "blend-mode": "normal",
+      "layers": [
+        {
+          "glass": false,
+          "image-name": "UniversityMark.png",
+          "name": "Знак Финансового университета"
+        }
+      ],
+      "specular": false,
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "iOS"
+    ]
+  }
+}
