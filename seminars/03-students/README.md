@@ -1,5 +1,7 @@
 # Семинар: учёт студентов
 
+[Посмотреть демонстрацию (MP4)](demo.mp4)
+
 Spring Boot 4.0.2, Gradle Wrapper 9.4.0, Java 17+, MySQL, Spring Data JPA, Thymeleaf и Lombok. Исходный код компилируется с `--release 17`. Gradle 9.4 поддерживает установленный JDK 26; Lombok 1.18.48 выбран с учётом этого JDK.
 
 ## Запуск с MySQL
